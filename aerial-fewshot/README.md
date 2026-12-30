@@ -389,10 +389,3 @@ tests/           python tests/test_offline.py, no model needed
 The target has not changed since the first version: **illegal waste dumps**, for which labelled photos are
 rare. They are harder: a dump has no fixed shape, size or colour. That is the next object.
 
-## Data and licences
-
-Photos: IGN, BD ORTHO, Licence Ouverte 2.0, except the 120 photos of Cannes, which come with EcoAI. Solar
-labels: Kasmi et al., BDAPPV, CC BY 4.0. Tennis and bunker labels: © OpenStreetMap contributors,
-[ODbL](https://www.openstreetmap.org/copyright). Details in [data/README.md](data/README.md).
-
-I am learning this in the open: if something looks wrong, please open an issue.

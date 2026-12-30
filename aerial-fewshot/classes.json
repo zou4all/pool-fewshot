@@ -1,0 +1,37 @@
+{
+  "pool": {
+    "title": "Pools",
+    "one": "swimming pool",
+    "many": "swimming pools",
+    "hint": "Include small, partly hidden and round above-ground pools.",
+    "words": ["pool"],
+    "dinov3": {
+      "method": "prototype", "object_m": 6.0, "lat": 43.5,
+      "threshold": {"prototype": 0.273, "linear": 0.809}
+    }
+  },
+  "solar": {
+    "title": "Solar panels",
+    "one": "solar panel array",
+    "many": "solar panel arrays",
+    "hint": "Draw one box around each group of panels that touch each other, not one box per panel. Include small groups.",
+    "words": ["solar", "panel", "photovoltaic", "array"],
+    "dinov3": {"object_m": 7.8, "lat": 43.5, "threshold": {"linear": 0.613}}
+  },
+  "tennis": {
+    "title": "Tennis courts",
+    "one": "tennis court",
+    "many": "tennis courts",
+    "hint": "Draw one box per court, even when courts are side by side. Include courts partly hidden by trees or cut by the edge of the photo.",
+    "words": ["court", "tennis"],
+    "dinov3": {"object_m": 37.1, "lat": 43.62, "squares": 8, "window": 5, "threshold": {"linear": 0.534}}
+  },
+  "bunker": {
+    "title": "Golf bunkers",
+    "one": "golf bunker",
+    "many": "golf bunkers",
+    "hint": "A golf bunker is a hollow filled with sand on a golf course. Draw one box per bunker. Include small ones, and ones partly hidden by trees or cut by the edge of the photo.",
+    "words": ["bunker", "sand"],
+    "dinov3": {"object_m": 11.7, "lat": 43.63, "threshold": {"linear": 0.649}}
+  }
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 382" width="600" height="382" role="img" aria-label="F1 of Qwen3-VL and DINOv3 on the final exam" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="600" height="382" fill="#0d1117"/>
+<text x="1.0" y="17.0" font-size="17" font-weight="600" fill="#efefef" text-anchor="start">F1 on the final exam</text>
+<text x="1.0" y="37.0" font-size="13" font-weight="400" fill="#9c9c9c" text-anchor="start">1 = every object found, no false alarm. Thin line: 95 % interval.</text>
+<rect x="1" y="50" width="12" height="12" rx="3" fill="#338ced"/>
+<text x="19.0" y="61.0" font-size="13" font-weight="400" fill="#9c9c9c" text-anchor="start">Qwen3-VL 4B, no example</text>
+<rect x="211" y="50" width="12" height="12" rx="3" fill="#e76624"/>
+<text x="229.0" y="61.0" font-size="13" font-weight="400" fill="#9c9c9c" text-anchor="start">DINOv3, five examples</text>
+<path d="M1.0 84V348" stroke="#474747"/>
+<text x="1.0" y="366.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="start">0</text>
+<path d="M138.8 84V348" stroke="#262b33"/>
+<text x="138.8" y="366.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">0.25</text>
+<path d="M276.5 84V348" stroke="#262b33"/>
+<text x="276.5" y="366.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">0.5</text>
+<path d="M414.2 84V348" stroke="#262b33"/>
+<text x="414.2" y="366.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">0.75</text>
+<path d="M552.0 84V348" stroke="#262b33"/>
+<text x="552.0" y="366.0" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="middle">1</text>
+<text x="7.0" y="98.0" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">Pools</text>
+<path d="M1 105h469.9a4 4 0 0 1 4 4v7a4 4 0 0 1 -4 4h-469.9z" fill="#338ced"/>
+<path d="M450.2 112.5H496.0M450.2 108.5v8M496.0 108.5v8" stroke="#efefef" stroke-width="1.5" fill="none"/>
+<text x="503.0" y="117.5" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">0.86</text>
+<path d="M1 122h455.2a4 4 0 0 1 4 4v7a4 4 0 0 1 -4 4h-455.2z" fill="#e76624"/>
+<text x="467.2" y="134.5" font-size="14" font-weight="400" fill="#efefef" text-anchor="start">0.83</text>
+<text x="7.0" y="166.0" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">Solar panels</text>
+<path d="M1 173h435.9a4 4 0 0 1 4 4v7a4 4 0 0 1 -4 4h-435.9z" fill="#338ced"/>
+<path d="M416.5 180.5H462.7M416.5 176.5v8M462.7 176.5v8" stroke="#efefef" stroke-width="1.5" fill="none"/>
+<text x="469.7" y="185.5" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">0.80</text>
+<path d="M1 190h354.7a4 4 0 0 1 4 4v7a4 4 0 0 1 -4 4h-354.7z" fill="#e76624"/>
+<text x="366.7" y="202.5" font-size="14" font-weight="400" fill="#efefef" text-anchor="start">0.65</text>
+<text x="7.0" y="234.0" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">Tennis courts</text>
+<path d="M1 241h393.5a4 4 0 0 1 4 4v7a4 4 0 0 1 -4 4h-393.5z" fill="#338ced"/>
+<path d="M352.2 248.5H435.0M352.2 244.5v8M435.0 244.5v8" stroke="#efefef" stroke-width="1.5" fill="none"/>
+<text x="442.0" y="253.5" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">0.72</text>
+<path d="M1 258h235.6a4 4 0 0 1 4 4v7a4 4 0 0 1 -4 4h-235.6z" fill="#e76624"/>
+<text x="247.6" y="270.5" font-size="14" font-weight="400" fill="#efefef" text-anchor="start">0.43</text>
+<text x="7.0" y="302.0" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">Golf bunkers</text>
+<path d="M1 309h416.6a4 4 0 0 1 4 4v7a4 4 0 0 1 -4 4h-416.6z" fill="#338ced"/>
+<path d="M389.2 316.5H450.7M389.2 312.5v8M450.7 312.5v8" stroke="#efefef" stroke-width="1.5" fill="none"/>
+<text x="457.7" y="321.5" font-size="14" font-weight="600" fill="#efefef" text-anchor="start">0.76</text>
+<path d="M1 326h155.5a4 4 0 0 1 4 4v7a4 4 0 0 1 -4 4h-155.5z" fill="#e76624"/>
+<text x="167.5" y="338.5" font-size="14" font-weight="400" fill="#efefef" text-anchor="start">0.29</text>
+</svg>

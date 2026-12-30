@@ -1,0 +1,6 @@
+# Only for DINOv3 (dino.py, live.py). Install the version of torch that fits your graphics card first: https://pytorch.org
+# The weights are free, but you have to accept their licence, then run: hf auth login
+# https://huggingface.co/facebook/dinov3-vitl16-pretrain-sat493m
+torch>=2.2
+transformers>=4.56
+huggingface_hub>=0.34

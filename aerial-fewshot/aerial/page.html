@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --page: #eef0ec; --panel: #fff; --ink: #1b211d; --soft: #5a645d; --line: #d3d9d0; --act: #2b5d43; --on-act: #fff;
+    --found: #ffe146; --false: #ff3ce6; --missed: #fff; --ignored: #aab4bd; --bad: #b3128f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --page: #171b18; --panel: #202622; --ink: #e9ece7; --soft: #a2ada5; --line: #363f39; --act: #8fd0a8;
+            --on-act: #14231a; --bad: #ff8be9; }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--page); color: var(--ink); font-variant-numeric: tabular-nums;
+         font: 15px/1.45 system-ui, "Segoe UI", Roboto, sans-serif; }
+  body > header { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center;
+                  gap: 4px 20px; padding: 12px 24px; background: var(--page); border-bottom: 1px solid var(--line); }
+  h1 { margin: 0; font-size: 20px; font-weight: 650; }
+  h2 { margin: 0; font-size: 16px; font-weight: 650; }
+  p { margin: 0; }
+  .soft { color: var(--soft); }
+  #where { flex: 1; min-width: 200px; overflow-wrap: anywhere; }
+  #status::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 7px; border-radius: 50%;
+                    background: var(--soft); }
+  #status.on::before { background: #d93025; animation: beat 1.6s infinite; }
+  @keyframes beat { 50% { opacity: .25; } }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  header button { padding: 6px 14px; border: 1px solid var(--act); border-radius: 6px; background: none; }
+  #back { background: var(--act); color: var(--on-act); }
+  :focus-visible { outline: 3px solid var(--act); outline-offset: 2px; }
+  main { max-width: 1900px; margin: 0 auto; padding: 16px 24px 48px; }
+
+  /* as many models side by side as the screen can hold, none taller than the screen, their photos in line.
+     --columns: the models of the longest row */
+  .row { display: grid; column-gap: 16px; max-width: calc(var(--columns) * (clamp(320px, 100vh - 300px, 620px) + 16px));
+         grid-template-columns: repeat(auto-fill, minmax(max(min(100%, 250px),
+           (100% - (var(--columns) - 1) * 16px) / var(--columns) - .1px), 1fr)); }
+  .way { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 6px 0 12px; }
+  .way h2 { margin-right: 8px; }
+  .way img { display: block; height: 76px; border-radius: 3px; }
+  .card { display: grid; grid-row: span 5; grid-template-rows: subgrid; align-content: start; margin-bottom: 16px;
+          padding: 12px 12px 10px; border-radius: 8px; background: var(--panel); }
+  .card.now { outline: 2px solid var(--act); }
+  .card > div:first-child { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; }
+  .score { min-height: 1.45em; }
+  .score b { font-size: 17px; }
+  .photo { position: relative; margin: 8px 0; background: #55605a; }
+  .photo img, .photo svg { display: block; width: 100%; height: 100%; }
+  .photo svg { position: absolute; inset: 0; }
+  rect { fill: none; vector-effect: non-scaling-stroke; stroke-width: 2.5; }
+  rect.under { stroke: #141414; stroke-width: 5; }
+  rect.found { stroke: var(--found); } rect.false { stroke: var(--false); }
+  rect.missed { stroke: var(--missed); stroke-dasharray: 8 6; }
+  rect.ignored { stroke: var(--ignored); }
+  .state { min-height: 1.45em; }
+  pre { height: 104px; margin: 6px 0 0; padding: 8px 10px; overflow: auto; border-radius: 5px; background: var(--page);
+        font: 12px/1.5 ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace; white-space: pre-wrap;
+        overflow-wrap: anywhere; }
+  .way:not([hidden]) + .row { max-width: calc(var(--columns) * (clamp(280px, 50vh - 90px, 420px) + 16px)); }
+  .way:not([hidden]) + .row pre, .way:not([hidden]) + .row .map { height: 76px; }
+  .writing pre::after { content: "▍"; animation: beat 1s infinite; }
+  .map { display: flex; gap: 12px; height: 104px; margin-top: 6px; font-size: 13px; }
+  .map img { height: 100%; image-rendering: pixelated; border-radius: 3px; }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0 0 28px; }
+  .legend i { display: inline-block; width: 26px; height: 16px; margin-right: 7px; vertical-align: -3px;
+              border-radius: 2px; background: #55605a; border: 2.5px solid; }
+  #strip { display: grid; gap: 10px; margin-top: 10px;
+           grid-template-columns: repeat(auto-fill, minmax(max(76px, 20px * var(--columns)), 1fr)); }
+  #strip button { padding: 0; border: 0; background: none; }
+  #strip img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 4px;
+               background: var(--line); }
+  #strip [aria-current=true] img { outline: 3px solid var(--act); outline-offset: 2px; }
+  #strip span { display: grid; grid-template-columns: repeat(var(--columns), 1fr); padding-top: 3px; font-size: 13px;
+                color: var(--soft); }
+  #strip .bad { color: var(--bad); font-weight: 700; }
+  details { margin-top: 28px; }
+  summary { cursor: pointer; }
+  blockquote { max-width: 80ch; margin: 10px 0; padding-left: 14px; border-left: 3px solid var(--line); }
+
+  @media (max-width: 640px) {
+    body > header, main { padding-left: 14px; padding-right: 14px; }
+    #where { order: 1; flex-basis: 100%; }
+    #status { margin-left: auto; }
+    pre, .map { height: 76px; }
+    .way h2 { flex-basis: 100%; }
+    .way img { height: 60px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Connecting</h1>
+  <p id="where" class="soft"></p>
+  <span id="status" role="status"></span>
+  <button id="back" hidden>Back to live</button>
+  <button id="pause" hidden>Pause</button>
+</header>
+<main hidden>
+  <section id="cards" aria-label="Every model on this photo"></section>
+  <p class="legend">
+    <span><i style="border-color: var(--found)"></i><span id="found">found</span></span>
+    <span class="scored"><i style="border-color: var(--false)"></i>false alarm</span>
+    <span class="scored"><i style="border-color: var(--missed); border-style: dashed"></i>missed</span>
+    <span id="ignored" hidden><i style="border-color: var(--ignored)"></i>not counted (label not sure)</span>
+  </p>
+  <section>
+    <h2>All the photos</h2>
+    <p class="soft" id="how"></p>
+    <div id="strip"></div>
+  </section>
+  <details id="asked"><summary>What the generative model is asked</summary></details>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const make = (tag, props = {}, ...inside) => {
+  const e = Object.assign(document.createElement(tag), props);
+  e.append(...inside);
+  return e;
+};
+const count = (n, one, many) => `${n} ${n === 1 ? one : many || one}`;
+let run, cards, thumbs, live, view, ended;          // view: the photo that was clicked, or null to follow
+
+const shown = () => view ?? live;
+
+const receive = {
+  hello(m) {
+    if (run) return location.reload();              // the program was started again
+    run = m; live = 0; view = null; ended = false;
+    run.answers = m.models.map(() => ({}));         // model -> photo -> answer
+    run.now = m.models.map(() => null);             // what each model is doing
+    run.skipped = m.models.map(() => new Set());    // photos that it was never shown
+    run.sizes = {};
+    document.title = $("title").textContent = m.title;
+    receive.pause({on: false});
+    $("pause").hidden = false;
+    document.querySelector("main").hidden = false;
+    document.querySelectorAll(".scored").forEach(e => { e.hidden = !m.scored; });
+    $("found").textContent = m.scored ? "found" : m.one;
+    $("how").textContent = `Under each photo: how many ${m.scored ? "mistakes each model made" : m.many + " each model "
+      + "found"}, in the order of the models above${m.rows[1] ? ", row by row" : ""}. `
+      + "Click on a photo to look at it again.";
+    document.body.style.setProperty("--columns", Math.max(...m.rows.map(r => r.models.length)));
+    cards = m.models.map(card);
+    $("cards").replaceChildren(...m.rows.flatMap(r => [way(r),
+      make("div", {className: "row"}, ...r.models.map(i => cards[i].box))]));
+    thumbs = m.photos.map(thumb);
+    $("strip").replaceChildren(...thumbs.map(t => t.box));
+    $("asked").hidden = !m.questions.length;
+    $("asked").append(...m.questions.map(q => make("blockquote", {textContent: q})));
+    draw();
+  },
+  look(m) { live = m.p; run.sizes[m.p] = m.size; if (view === null) draw(); },
+  state(m) {
+    run.now[m.m] = m;
+    if (m.p == null || m.p === shown()) drawCard(m.m);
+    if (run.rows[1] && $("status").className) {     // the model at work can be off the screen
+      const {name, how} = run.models[m.m];
+      $("status").textContent = `Live: ${name}, ${how}`;
+    }
+  },
+  text(m) { run.now[m.m] = m; if (m.p === shown()) drawCard(m.m); },
+  skip(m) { run.skipped[m.m].add(m.p); if (m.p === shown()) drawCard(m.m); },
+  answer(m) {
+    run.sizes[m.p] = m.size;
+    if (m.verdicts.includes("ignored")) $("ignored").hidden = false;
+    run.answers[m.m][m.p] = m;
+    if (run.now[m.m]?.p === m.p) run.now[m.m] = null;
+    if (m.p === shown()) drawCard(m.m);
+    drawScore(m.m);
+    drawMarks(m.p);
+  },
+  pause(m) {
+    $("pause").textContent = m.on ? "Resume" : "Pause";
+    $("status").className = m.on || run.replay ? "" : "on";
+    $("status").textContent = m.on ? "Paused" : run.replay ? "Saved answers" : "Live";
+  },
+  end() {
+    ended = true;
+    $("status").className = "";
+    $("status").textContent = "Finished";
+    $("pause").hidden = true;
+    draw();
+  },
+};
+
+function way(row) {                                 // the examples that the models of a row are shown
+  return make("div", {className: "way", hidden: !row.title}, make("h2", {textContent: row.title}),
+    ...row.examples.map((i, n) => make("a", {href: `example/${i}`, target: "_blank"},
+      make("img", {src: `example/${i}?side=300`, alt: `Example ${n + 1}`}))));
+}
+
+function card(model) {
+  const c = {img: make("img", {alt: ""}), svg: document.createElementNS("http://www.w3.org/2000/svg", "svg"),
+             score: make("p", {className: "score soft"}), state: make("p", {className: "state"}),
+             pre: make("pre", {hidden: !model.writes}), map: make("img", {alt: "Map of the scores"})};
+  c.img.onload = () => {                            // a photo that no model has seen yet has no size
+    if (!run.sizes[shown()]) c.photo.style.aspectRatio = `${c.img.naturalWidth} / ${c.img.naturalHeight}`;
+  };
+  c.photo = make("div", {className: "photo"}, c.img, c.svg);
+  c.about = make("div", {className: "map", hidden: true}, c.map,
+    make("p", {className: "soft",
+               textContent: "The score of each square. Every bright spot above the threshold becomes a box."}));
+  c.box = make("article", {className: "card"},
+    make("div", {}, make("h2", {textContent: model.name}),
+      make("span", {className: "soft", textContent: model.how, hidden: !!run.rows[0].title})),
+    c.score, c.photo, c.state, c.pre, c.about);
+  return c;
+}
+
+function thumb(name, p) {
+  const t = {marks: run.models.map(() => make("i", {textContent: "–", style: "font-style: normal"}))};
+  t.box = make("button", {title: name, onclick: () => choose(p)},
+    make("img", {src: `photo/${p}?side=180`, alt: name, loading: "lazy"}),
+    ...run.rows.map(r => make("span", {}, ...r.models.map(m => t.marks[m]))));
+  return t;
+}
+
+function choose(p) {
+  view = p === live && !ended ? null : Math.max(0, Math.min(run.photos.length - 1, p));
+  draw();
+  scrollTo({top: 0, behavior: "smooth"});
+}
+
+function draw() {                                   // everything that depends on the photo
+  const p = shown(), name = run.photos[p];
+  $("where").textContent = `Photo ${p + 1} of ${run.photos.length}, ${run.about}: ${name}`;
+  $("back").hidden = view === null || ended;
+  thumbs.forEach((t, i) => t.box.setAttribute("aria-current", i === p));
+  cards.forEach((c, m) => {
+    if (c.img.alt !== name) Object.assign(c.img, {src: `photo/${p}`, alt: name});
+    drawCard(m);
+  });
+}
+
+function drawCard(m) {
+  const c = cards[m], p = shown(), done = run.answers[m][p], now = run.now[m];
+  const here = !done && now && (now.p == null || now.p === p) ? now : null;
+  if (run.sizes[p]) {
+    const [w, h] = run.sizes[p];
+    c.photo.style.aspectRatio = `${w} / ${h}`;
+    c.svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+  }
+  const boxes = done ? [...done.missed.map(b => [b, "missed"]), ...done.boxes.map((b, i) => [b, done.verdicts[i]])]
+                     : (here?.boxes || []).map(b => [b, "found"]);
+  const rect = ([x1, y1, x2, y2], kind) =>
+    `<rect class="${kind}" x="${x1}" y="${y1}" width="${x2 - x1}" height="${y2 - y1}"/>`;
+  c.svg.innerHTML = boxes.map(([b, kind]) => rect(b, "under") + rect(b, kind)).join("");
+  c.box.classList.toggle("now", !!here && !here.stopped && !ended);
+  c.box.classList.toggle("writing", here?.is === "text");
+  c.about.hidden = done?.map == null;
+  if (done?.map != null) c.map.src = `map/${done.map}`;
+  const text = done?.text ?? here?.text ?? "";
+  if (c.pre.textContent !== text) c.pre.textContent = text;
+  if (here) c.pre.scrollTop = c.pre.scrollHeight;
+  c.state.textContent = done ? told(done) : run.skipped[m].has(p) ? "Not tested on this photo"
+    : !here ? "Waiting" : here.is === "text" ? "Writing" : here.doing;
+}
+
+function told(done) {                               // an answer in words
+  const n = kind => done.verdicts.filter(v => v === kind).length;
+  const what = run.scored
+    ? `${n("found")} found, ${count(n("false"), "false alarm", "false alarms")}, ${done.missed.length} missed`
+    : count(done.boxes.length, run.one, run.many);
+  return what + (done.seconds ? `, in ${done.seconds.toFixed(done.seconds < 1 ? 2 : 1)} s` : "");
+}
+
+function drawScore(m) {
+  const all = Object.values(run.answers[m]), on = ` on ${count(all.length, "photo", "photos")}`;
+  const sum = f => all.reduce((n, a) => n + f(a), 0);
+  const [found, wrong] = ["found", "false"].map(kind => sum(a => a.verdicts.filter(v => v === kind).length));
+  const missed = sum(a => a.missed.length), boxes = sum(a => a.boxes.length);
+  const f1 = 2 * found / Math.max(1, 2 * found + wrong + missed);
+  cards[m].score.replaceChildren(...run.scored
+    ? ["F1 ", make("b", {textContent: f1.toFixed(2)}), `${on}: ${found} found, ${wrong} false, ${missed} missed`]
+    : [make("b", {textContent: boxes}), ` ${boxes === 1 ? run.one : run.many}${on}`]);
+}
+
+function drawMarks(p) {
+  run.models.forEach((_, m) => {
+    const a = run.answers[m][p];
+    if (!a) return;
+    const n = run.scored ? a.verdicts.filter(v => v === "false").length + a.missed.length : a.boxes.length;
+    thumbs[p].marks[m].textContent = n;
+    thumbs[p].marks[m].className = run.scored && n ? "bad" : "";
+  });
+}
+
+$("back").onclick = () => { view = null; draw(); };
+$("pause").onclick = () => fetch($("pause").textContent === "Pause" ? "pause" : "go", {method: "POST"});
+addEventListener("keydown", e => {
+  if (!run || e.altKey || e.ctrlKey || e.metaKey) return;
+  if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+    view = Math.max(0, Math.min(run.photos.length - 1, shown() + (e.key === "ArrowLeft" ? -1 : 1)));
+    draw();
+  } else if (e.key === "Escape" && !ended) $("back").onclick();
+});
+
+const source = new EventSource("events");
+source.onmessage = e => { const m = JSON.parse(e.data); receive[m.is](m); };
+source.onerror = () => {
+  $("status").className = "";
+  $("status").textContent = "The program has stopped. Start it again and this page comes back.";
+  $("pause").hidden = true;
+};
+</script>
+</body>
+</html>

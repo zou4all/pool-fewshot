@@ -1,0 +1,97 @@
+{"class": "pool", "half": "a", "model": "gemma4:e2b-it-qat", "digest": "07ea59a47401", "examples": "dialogue", "question": "This is an aerial photo taken from directly above. Find every swimming pool. Include small, partly hidden and round above-ground pools. Answer with a JSON list only, one entry per swimming pool, like [{\"bbox_2d\": [x1, y1, x2, y2], \"label\": \"swimming pool\"}]. Coordinates are integers from 0 to 1000, relative to the width and height of the photo. If there is no swimming pool, answer [].", "date": "2026-12-30"}
+{"photo": "cannes-1161", "boxes": [], "seconds": 0.76, "answer": "[]", "readable": true}
+{"photo": "neg-0005", "boxes": [], "seconds": 0.34, "answer": "[]", "readable": true}
+{"photo": "cannes-1049", "boxes": [[226.304, 157.696, 266.752, 213.504]], "seconds": 0.57, "answer": "[{\"box_2d\": [308, 442, 417, 521], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0015", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "cannes-110", "boxes": [[257.024, 138.24, 326.656, 192.0]], "seconds": 0.6, "answer": "[{\"box_2d\": [270, 502, 375, 638], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "cannes-10", "boxes": [[226.304, 312.832, 271.872, 366.08]], "seconds": 0.56, "answer": "[{\"box_2d\": [611, 442, 715, 531], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0039", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1043", "boxes": [[52.736, 395.776, 88.064, 421.888]], "seconds": 0.56, "answer": "[{\"box_2d\": [773, 103, 824, 172], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0043", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1256", "boxes": [], "seconds": 0.34, "answer": "[]", "readable": true}
+{"photo": "cannes-119", "boxes": [[192.0, 307.2, 220.672, 344.064], [247.296, 288.768, 279.04, 320.512], [266.752, 264.192, 305.664, 294.912], [279.04, 247.808, 323.072, 282.624], [139.776, 299.008, 171.52, 333.824], [5.632, 405.504, 38.4, 438.272], [5.632, 456.704, 64.512, 510.976]], "seconds": 2.47, "answer": "[{\"box_2d\": [600, 375, 672, 431], \"label\": \"swimming pool\"}, {\"box_2d\": [564, 483, 626, 545], \"label\": \"swimming pool\"}, {\"box_2d\": [516, 521, 576, 597], \"label\": \"swimming pool\"}, {\"box_2d\": [484, 545, 552, 631], \"label\": \"swimming pool\"}, {\"box_2d\": [584, 273, 652, 335], \"label\": \"swimming pool\"}, {\"box_2d\": [792, 11, 856, 75], \"label\": \"swimming pool\"}, {\"box_2d\": [892, 11, 998, 126], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0037", "boxes": [], "seconds": 0.34, "answer": "[]", "readable": true}
+{"photo": "cannes-1212", "boxes": [[52.224, 241.152, 94.72, 279.04], [99.328, 401.408, 145.92, 457.216]], "seconds": 0.8, "answer": "[{\"box_2d\": [471, 102, 545, 185], \"label\": \"swimming pool\"}, {\"box_2d\": [784, 194, 893, 285], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0023", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-121", "boxes": [[103.936, 304.64, 171.52, 386.56]], "seconds": 0.56, "answer": "[{\"box_2d\": [595, 203, 755, 335], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "cannes-1200", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "neg-0017", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1004", "boxes": [[139.776, 436.224, 195.072, 511.488]], "seconds": 0.55, "answer": "[{\"box_2d\": [852, 273, 999, 381], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0027", "boxes": [[5.12, 340.48, 163.328, 511.488]], "seconds": 0.54, "answer": "[{\"bbox_2d\": [665, 10, 999, 319], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "cannes-1263", "boxes": [[177.664, 59.392, 254.464, 117.76]], "seconds": 0.55, "answer": "[{\"box_2d\": [116, 347, 230, 497], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "cannes-1040", "boxes": [[416.768, 157.696, 443.392, 185.344]], "seconds": 0.99, "answer": "[{\"box_2d\": [308, 814, 362, 866], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0081", "boxes": [], "seconds": 0.34, "answer": "[]", "readable": true}
+{"photo": "cannes-1214", "boxes": [[177.664, 299.008, 217.6, 355.328]], "seconds": 0.56, "answer": "[{\"box_2d\": [584, 347, 694, 425], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0055", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1061", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1183", "boxes": [[266.752, 241.152, 376.32, 315.904]], "seconds": 0.56, "answer": "[{\"box_2d\": [471, 521, 617, 735], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0001", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "cannes-1206", "boxes": [[162.816, 30.72, 262.656, 247.808]], "seconds": 0.54, "answer": "[{\"box_2d\": [60, 318, 484, 513], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0063", "boxes": [], "seconds": 0.31, "answer": "[]", "readable": true}
+{"photo": "cannes-1071", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1047", "boxes": [[129.024, 299.008, 176.64, 339.456]], "seconds": 0.97, "answer": "[{\"box_2d\": [584, 252, 663, 345], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0059", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "cannes-1188", "boxes": [[271.872, 71.68, 336.896, 117.76]], "seconds": 0.56, "answer": "[{\"box_2d\": [140, 531, 230, 658], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0035", "boxes": [], "seconds": 0.31, "answer": "[]", "readable": true}
+{"photo": "cannes-1078", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "neg-0031", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1252", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "neg-0009", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1092", "boxes": [[0.0, 307.2, 34.816, 344.064], [309.248, 387.584, 350.208, 416.768]], "seconds": 0.76, "answer": "[{\"box_2d\": [600, 0, 672, 68], \"label\": \"swimming pool\"}, {\"box_2d\": [757, 604, 814, 684], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0061", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1017", "boxes": [[143.872, 192.512, 175.104, 218.624]], "seconds": 1.0, "answer": "[{\"box_2d\": [376, 281, 427, 342], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "cannes-1164", "boxes": [[42.496, 364.544, 72.704, 399.872]], "seconds": 0.57, "answer": "[{\"box_2d\": [712, 83, 781, 142], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0067", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "cannes-1167", "boxes": [[271.872, 138.24, 328.704, 175.104]], "seconds": 0.58, "answer": "[{\"box_2d\": [270, 531, 342, 642], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0033", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1107", "boxes": [[5.632, 364.544, 54.784, 402.432], [5.632, 312.832, 54.784, 351.232], [5.632, 427.008, 54.784, 465.92], [195.072, 447.488, 336.896, 511.488]], "seconds": 1.32, "answer": "[{\"box_2d\": [712, 11, 786, 107], \"label\": \"swimming pool\"}, {\"box_2d\": [611, 11, 686, 107], \"label\": \"swimming pool\"}, {\"box_2d\": [834, 11, 910, 107], \"label\": \"swimming pool\"}, {\"box_2d\": [874, 381, 999, 658], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0057", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1197", "boxes": [[210.944, 447.488, 271.872, 511.488]], "seconds": 0.56, "answer": "[{\"box_2d\": [874, 412, 999, 531], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0025", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1119", "boxes": [[64.512, 340.48, 121.344, 382.464], [334.336, 364.544, 382.464, 401.92]], "seconds": 0.79, "answer": "[{\"box_2d\": [665, 126, 747, 237], \"label\": \"swimming pool\"}, {\"box_2d\": [712, 653, 785, 747], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0019", "boxes": [], "seconds": 0.75, "answer": "[]", "readable": true}
+{"photo": "cannes-1172", "boxes": [], "seconds": 0.34, "answer": "[]", "readable": true}
+{"photo": "cannes-1259", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "neg-0077", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "cannes-1127", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "neg-0041", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "cannes-1225", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "neg-0021", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "cannes-1204", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "neg-0071", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1116", "boxes": [], "seconds": 0.76, "answer": "[]", "readable": true}
+{"photo": "neg-0075", "boxes": [], "seconds": 0.37, "answer": "[]", "readable": true}
+{"photo": "cannes-109", "boxes": [[396.8, 299.008, 443.392, 339.456], [5.12, 192.512, 70.144, 231.424]], "seconds": 0.8, "answer": "[{\"box_2d\": [584, 775, 663, 866], \"label\": \"swimming pool\"}, {\"box_2d\": [376, 10, 452, 137], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "cannes-1109", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "neg-0065", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1111", "boxes": [], "seconds": 0.34, "answer": "[]", "readable": true}
+{"photo": "neg-0013", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1026", "boxes": [], "seconds": 0.34, "answer": "[]", "readable": true}
+{"photo": "neg-0051", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "cannes-1237", "boxes": [[129.024, 395.776, 185.344, 479.232]], "seconds": 0.61, "answer": "[{\"box_2d\": [773, 252, 936, 362], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0069", "boxes": [[108.544, 387.584, 148.48, 425.472]], "seconds": 0.98, "answer": "[{\"box_2d\": [757, 212, 831, 290], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "cannes-1208", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "neg-0029", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "cannes-1149", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1076", "boxes": [[5.12, 344.064, 60.416, 396.8]], "seconds": 0.54, "answer": "[{\"box_2d\": [672, 10, 775, 118], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0003", "boxes": [], "seconds": 0.31, "answer": "[]", "readable": true}
+{"photo": "cannes-1058", "boxes": [[160.768, 344.064, 195.072, 386.56]], "seconds": 0.56, "answer": "[{\"box_2d\": [672, 314, 755, 381], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0047", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1099", "boxes": [[236.032, 312.832, 336.896, 396.8]], "seconds": 0.59, "answer": "[{\"box_2d\": [611, 461, 775, 658], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0079", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1050", "boxes": [[160.768, 401.408, 202.752, 447.488], [318.464, 436.224, 382.464, 510.976], [443.392, 436.224, 486.912, 510.976]], "seconds": 1.58, "answer": "[{\"box_2d\": [784, 314, 874, 396], \"label\": \"swimming pool\"}, {\"box_2d\": [852, 622, 998, 747], \"label\": \"swimming pool\"}, {\"box_2d\": [852, 866, 998, 951], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0011", "boxes": [], "seconds": 0.37, "answer": "[]", "readable": true}
+{"photo": "cannes-1156", "boxes": [[52.224, 312.832, 72.704, 348.16], [314.368, 364.544, 344.064, 396.8]], "seconds": 0.84, "answer": "[{\"box_2d\": [611, 102, 680, 142], \"label\": \"swimming pool\"}, {\"box_2d\": [712, 614, 775, 672], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0049", "boxes": [], "seconds": 0.36, "answer": "[]", "readable": true}
+{"photo": "cannes-1068", "boxes": [[177.664, 258.048, 339.456, 386.56]], "seconds": 0.59, "answer": "[{\"box_2d\": [504, 347, 755, 663], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "cannes-122", "boxes": [[160.256, 294.912, 224.768, 366.08]], "seconds": 0.6, "answer": "[{\"box_2d\": [576, 313, 715, 439], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0007", "boxes": [], "seconds": 0.36, "answer": "[]", "readable": true}
+{"photo": "cannes-1056", "boxes": [[192.0, 339.968, 236.032, 377.344]], "seconds": 0.59, "answer": "[{\"box_2d\": [664, 375, 737, 461], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0053", "boxes": [], "seconds": 0.32, "answer": "[]", "readable": true}
+{"photo": "cannes-1241", "boxes": [], "seconds": 0.34, "answer": "[]", "readable": true}
+{"photo": "neg-0045", "boxes": [], "seconds": 0.75, "answer": "[]", "readable": true}
+{"photo": "cannes-1221", "boxes": [[5.12, 299.008, 43.52, 339.456]], "seconds": 0.58, "answer": "[{\"box_2d\": [584, 10, 663, 85], \"label\": \"swimming pool\"}]", "readable": true}
+{"photo": "neg-0083", "boxes": [], "seconds": 0.33, "answer": "[]", "readable": true}
+{"photo": "cannes-1052", "boxes": [], "seconds": 0.35, "answer": "[]", "readable": true}
+{"photo": "neg-0073", "boxes": [], "seconds": 0.34, "answer": "[]", "readable": true}
+{"photo": "cannes-1199", "boxes": [], "seconds": 0.34, "answer": "[]", "readable": true}

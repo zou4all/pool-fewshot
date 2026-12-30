@@ -1,0 +1,96 @@
+{"class": "solar", "half": "a", "model": "qwen3-vl:4b-instruct", "examples": "none", "digest": "84f7ed8042fa", "question": "This is an aerial photo taken from directly above. Find every solar panel array. Draw one box around each group of panels that touch each other, not one box per panel. Include small groups. Answer with a JSON list only, one entry per solar panel array, like [{\"bbox_2d\": [x1, y1, x2, y2], \"label\": \"solar panel array\"}]. Coordinates are integers from 0 to 1000, relative to the width and height of the photo. If there is no solar panel array, answer [].", "date": "2026-12-26"}
+{"photo": "solar-QFWEL2A5AEYQCP", "boxes": [[184.8, 179.2, 218.0, 195.2]], "seconds": 1.49, "readable": true, "answer": "[{\"bbox_2d\": [462, 448, 545, 488], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-OFTEL3DFDXCKIY", "boxes": [[184.8, 185.6, 223.2, 212.0]], "seconds": 1.23, "readable": true, "answer": "[{\"bbox_2d\": [462, 464, 558, 530], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-MGRQZ3CD2TVTZN", "boxes": [], "seconds": 0.72, "readable": true, "answer": "[]"}
+{"photo": "solar-SLRXH73E3JSZQR", "boxes": [[175.2, 192.0, 207.6, 228.0]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [438, 480, 519, 570], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-GUGGP4830GBZKW", "boxes": [], "seconds": 0.71, "readable": true, "answer": "[]"}
+{"photo": "solar-BIXVS3B77SUCKZ", "boxes": [], "seconds": 0.7, "readable": true, "answer": "[]"}
+{"photo": "solar-LDUTM4E77PSASY", "boxes": [[176.0, 194.0, 211.2, 211.2]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [440, 485, 528, 528], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-GXOAK6A72EPKAB", "boxes": [[200.0, 173.2, 230.0, 200.0], [179.2, 197.6, 200.0, 217.6]], "seconds": 1.68, "readable": true, "answer": "[{\"bbox_2d\": [500, 433, 575, 500], \"label\": \"solar panel array\"}, {\"bbox_2d\": [448, 494, 500, 544], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-YDUOGDD4PYBRN", "boxes": [[170.8, 185.2, 201.6, 213.2]], "seconds": 1.19, "readable": true, "answer": "[{\"bbox_2d\": [427, 463, 504, 533], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-DJECK5784QAJAR", "boxes": [[276.0, 230.8, 310.8, 253.2]], "seconds": 1.19, "readable": true, "answer": "[{\"bbox_2d\": [690, 577, 777, 633], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-VJFOY86B5DSKQY", "boxes": [], "seconds": 0.71, "readable": true, "answer": "[]"}
+{"photo": "solar-XIMJS7BC5RFJVW", "boxes": [[172.0, 175.2, 228.8, 222.4]], "seconds": 1.2, "readable": true, "answer": "[{\"bbox_2d\": [430, 438, 572, 556], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-BRMEM75C1WVRWS", "boxes": [], "seconds": 0.71, "readable": true, "answer": "[]"}
+{"photo": "solar-XEVZVA19MKQDH", "boxes": [], "seconds": 0.71, "readable": true, "answer": "[]"}
+{"photo": "solar-FKZZA16AAEZVZT", "boxes": [], "seconds": 0.71, "readable": true, "answer": "[]"}
+{"photo": "solar-QJYXC80E6GYZJH", "boxes": [], "seconds": 0.71, "readable": true, "answer": "[]"}
+{"photo": "solar-GPSKG4381ODCNG", "boxes": [], "seconds": 0.72, "readable": true, "answer": "[]"}
+{"photo": "solar-AXGLF7D08UCXQL", "boxes": [[196.0, 246.8, 231.2, 263.6]], "seconds": 1.22, "readable": true, "answer": "[{\"bbox_2d\": [490, 617, 578, 659], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-OJDKH48EFRBNRR", "boxes": [[187.2, 190.0, 241.6, 225.2]], "seconds": 1.2, "readable": true, "answer": "[{\"bbox_2d\": [468, 475, 604, 563], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-JRWAP4D1CQIRQ", "boxes": [[191.2, 196.8, 227.2, 226.0]], "seconds": 1.2, "readable": true, "answer": "[{\"bbox_2d\": [478, 492, 568, 565], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-ESSHK700DFKCBD", "boxes": [[170.8, 180.8, 207.6, 218.0]], "seconds": 1.19, "readable": true, "answer": "[{\"bbox_2d\": [427, 452, 519, 545], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-NUMYT55DFYVSYV", "boxes": [[175.2, 153.2, 295.2, 249.2]], "seconds": 1.16, "readable": true, "answer": "[{\"bbox_2d\": [438, 383, 738, 623], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-DMWKO1758HWBDV", "boxes": [[185.2, 180.8, 294.0, 246.8]], "seconds": 1.19, "readable": true, "answer": "[{\"bbox_2d\": [463, 452, 735, 617], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-EZKRB8039IYHJQ", "boxes": [[148.0, 206.0, 175.2, 230.0]], "seconds": 1.17, "readable": true, "answer": "[{\"bbox_2d\": [370, 515, 438, 575], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-EARXE7EA0BMIHL", "boxes": [[190.4, 196.8, 216.8, 217.6], [224.8, 203.2, 245.6, 216.8]], "seconds": 1.65, "readable": true, "answer": "[{\"bbox_2d\": [476, 492, 542, 544], \"label\": \"solar panel array\"}, {\"bbox_2d\": [562, 508, 614, 542], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-GQVHR49EETDRHX", "boxes": [[163.6, 181.6, 200.0, 205.2], [289.2, 334.8, 323.6, 364.0]], "seconds": 1.66, "readable": true, "answer": "[{\"bbox_2d\": [409, 454, 500, 513], \"label\": \"solar panel array\"}, {\"bbox_2d\": [723, 837, 809, 910], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-CRIXG43C5JCFMJ", "boxes": [[50.8, 259.2, 86.4, 296.0], [170.8, 200.8, 204.0, 237.6]], "seconds": 1.63, "readable": true, "answer": "[{\"bbox_2d\": [127, 648, 216, 740], \"label\": \"solar panel array\"}, {\"bbox_2d\": [427, 502, 510, 594], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-FBNGX83F7IXBCX", "boxes": [], "seconds": 0.69, "readable": true, "answer": "[]"}
+{"photo": "solar-NXWQA9790CFEWB", "boxes": [], "seconds": 0.69, "readable": true, "answer": "[]"}
+{"photo": "solar-ZYQYH2C72JCDSS", "boxes": [[135.2, 166.4, 173.2, 185.2]], "seconds": 1.17, "readable": true, "answer": "[{\"bbox_2d\": [338, 416, 433, 463], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-GQEFW1F88LRZXD", "boxes": [[207.6, 215.2, 261.2, 255.2], [285.6, 232.0, 350.0, 300.0]], "seconds": 1.63, "readable": true, "answer": "[{\"bbox_2d\": [519, 538, 653, 638], \"label\": \"solar panel array\"}, {\"bbox_2d\": [714, 580, 875, 750], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-WBJCR1411NYUKP", "boxes": [], "seconds": 0.69, "readable": true, "answer": "[]"}
+{"photo": "solar-QCVOY6426PUZDO", "boxes": [], "seconds": 0.69, "readable": true, "answer": "[]"}
+{"photo": "solar-KTUJU7033HZCGD", "boxes": [[146.0, 191.2, 213.2, 238.0], [31.6, 130.8, 54.8, 149.2], [35.2, 150.8, 54.8, 178.0]], "seconds": 2.06, "readable": true, "answer": "[{\"bbox_2d\": [365, 478, 533, 595], \"label\": \"solar panel array\"}, {\"bbox_2d\": [79, 327, 137, 373], \"label\": \"solar panel array\"}, {\"bbox_2d\": [88, 377, 137, 445], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-EJMLX685FAFLCD", "boxes": [[191.2, 186.4, 212.0, 216.0]], "seconds": 1.17, "readable": true, "answer": "[{\"bbox_2d\": [478, 466, 530, 540], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-QKGTC137YAAYQ", "boxes": [[163.6, 170.8, 206.8, 204.4]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [409, 427, 517, 511], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-HTXRI6D2DIRBGS", "boxes": [[240.0, 222.0, 262.0, 250.0]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [600, 555, 655, 625], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-CSKTQ714EPNZFD", "boxes": [[163.2, 184.0, 202.4, 215.2]], "seconds": 1.19, "readable": true, "answer": "[{\"bbox_2d\": [408, 460, 506, 538], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-BLXSS7D7CXVFBG", "boxes": [[169.2, 187.2, 218.0, 208.0]], "seconds": 1.19, "readable": true, "answer": "[{\"bbox_2d\": [423, 468, 545, 520], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-BWLHH1844IHTIA", "boxes": [[198.0, 163.2, 228.0, 193.2]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [495, 408, 570, 483], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-RMFKM51B6OMCPE", "boxes": [[193.2, 237.2, 217.2, 265.2]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [483, 593, 543, 663], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-MZUOM458DIBMTW", "boxes": [], "seconds": 0.67, "readable": true, "answer": "[]"}
+{"photo": "solar-CAGRH411FTMNLG", "boxes": [[156.8, 180.8, 197.6, 214.0]], "seconds": 1.19, "readable": true, "answer": "[{\"bbox_2d\": [392, 452, 494, 535], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-HYCQS6029BGVCA", "boxes": [[170.0, 188.0, 188.0, 208.0], [196.8, 190.4, 215.2, 210.0]], "seconds": 1.66, "readable": true, "answer": "[{\"bbox_2d\": [425, 470, 470, 520], \"label\": \"solar panel array\"}, {\"bbox_2d\": [492, 476, 538, 525], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-NLRVQ19D0MWVET", "boxes": [[184.8, 193.6, 228.0, 210.0]], "seconds": 1.19, "readable": true, "answer": "[{\"bbox_2d\": [462, 484, 570, 525], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-TTDDT4FF4FCKTW", "boxes": [[171.2, 172.0, 216.0, 213.2], [323.2, 215.2, 352.8, 244.8], [221.6, 20.0, 257.6, 73.2], [64.0, 135.2, 89.2, 160.0]], "seconds": 2.6, "readable": true, "answer": "[{\"bbox_2d\": [428, 430, 540, 533], \"label\": \"solar panel array\"}, {\"bbox_2d\": [808, 538, 882, 612], \"label\": \"solar panel array\"}, {\"bbox_2d\": [554, 50, 644, 183], \"label\": \"solar panel array\"}, {\"bbox_2d\": [160, 338, 223, 400], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-VQGUF693EBXHKE", "boxes": [[174.8, 169.2, 205.6, 199.2], [198.0, 189.2, 220.8, 216.0], [164.8, 234.8, 215.2, 274.8]], "seconds": 2.13, "readable": true, "answer": "[{\"bbox_2d\": [437, 423, 514, 498], \"label\": \"solar panel array\"}, {\"bbox_2d\": [495, 473, 552, 540], \"label\": \"solar panel array\"}, {\"bbox_2d\": [412, 587, 538, 687], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-FQMHF79FDQOIOQ", "boxes": [[173.6, 200.0, 213.6, 226.8]], "seconds": 1.2, "readable": true, "answer": "[{\"bbox_2d\": [434, 500, 534, 567], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-CHRUX47C6WNAEE", "boxes": [[195.2, 155.2, 212.0, 191.2], [337.2, 332.0, 362.0, 363.2]], "seconds": 1.66, "readable": true, "answer": "[{\"bbox_2d\": [488, 388, 530, 478], \"label\": \"solar panel array\"}, {\"bbox_2d\": [843, 830, 905, 908], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-QGBUY1235ZZCHL", "boxes": [[216.0, 206.8, 236.4, 243.6]], "seconds": 1.19, "readable": true, "answer": "[{\"bbox_2d\": [540, 517, 591, 609], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-ZUHFO9AB5OQMWB", "boxes": [], "seconds": 0.69, "readable": true, "answer": "[]"}
+{"photo": "solar-IVPXN2A47CENCX", "boxes": [], "seconds": 0.7, "readable": true, "answer": "[]"}
+{"photo": "solar-HLOQC704DTSXAI", "boxes": [[165.6, 185.2, 217.2, 208.0]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [414, 463, 543, 520], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-YKKZX8980TKXQC", "boxes": [], "seconds": 0.68, "readable": true, "answer": "[]"}
+{"photo": "solar-WRVAS4C42OFVZY", "boxes": [[176.0, 170.8, 204.8, 216.0], [156.0, 115.2, 186.4, 159.2]], "seconds": 1.66, "readable": true, "answer": "[{\"bbox_2d\": [440, 427, 512, 540], \"label\": \"solar panel array\"}, {\"bbox_2d\": [390, 288, 466, 398], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-CHVQJ441ANFSDY", "boxes": [[163.2, 191.2, 195.2, 219.2], [300.0, 231.2, 328.0, 264.0]], "seconds": 1.66, "readable": true, "answer": "[{\"bbox_2d\": [408, 478, 488, 548], \"label\": \"solar panel array\"}, {\"bbox_2d\": [750, 578, 820, 660], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-PNKJR38EDFHZUU", "boxes": [[186.4, 163.2, 208.0, 196.8]], "seconds": 1.19, "readable": true, "answer": "[{\"bbox_2d\": [466, 408, 520, 492], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-AGWCW172BUKCLQ", "boxes": [], "seconds": 0.68, "readable": true, "answer": "[]"}
+{"photo": "solar-CPHFA5536FYDWZ", "boxes": [[195.2, 164.8, 220.8, 200.0]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [488, 412, 552, 500], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-HPFNS1C8APVHRL", "boxes": [[0.0, 180.0, 26.0, 216.0]], "seconds": 1.17, "readable": true, "answer": "[{\"bbox_2d\": [0, 450, 65, 540], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-KLBCN7223RWKXC", "boxes": [[184.8, 188.0, 244.0, 211.2]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [462, 470, 610, 528], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-BVRNX2C7FKXFNN", "boxes": [], "seconds": 0.68, "readable": true, "answer": "[]"}
+{"photo": "solar-AMNPQ4377GAANL", "boxes": [], "seconds": 0.72, "readable": true, "answer": "[]"}
+{"photo": "solar-AABCN78E1YHCWW", "boxes": [[184.0, 177.6, 217.2, 216.4]], "seconds": 1.23, "readable": true, "answer": "[{\"bbox_2d\": [460, 444, 543, 541], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-AKHYZ3B37CHDQT", "boxes": [[202.0, 196.8, 238.8, 214.0]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [505, 492, 597, 535], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-KFDRB611ZQBDB", "boxes": [[173.6, 190.8, 202.8, 210.0]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [434, 477, 507, 525], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-MFNTY6D70RLEKJ", "boxes": [[191.2, 189.6, 228.0, 216.0]], "seconds": 1.2, "readable": true, "answer": "[{\"bbox_2d\": [478, 474, 570, 540], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-WFKUO3EA2GZXJB", "boxes": [[155.2, 180.0, 192.0, 223.2]], "seconds": 1.24, "readable": true, "answer": "[{\"bbox_2d\": [388, 450, 480, 558], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-BJSDI4181ELCRD", "boxes": [], "seconds": 0.7, "readable": true, "answer": "[]"}
+{"photo": "solar-EIIVJ3F9QHGVQ", "boxes": [[207.2, 242.0, 231.2, 273.2]], "seconds": 1.2, "readable": true, "answer": "[{\"bbox_2d\": [518, 605, 578, 683], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-NIBSJ4E1EIGUUL", "boxes": [], "seconds": 0.68, "readable": true, "answer": "[]"}
+{"photo": "solar-XPFLS3C69ORQRH", "boxes": [[0.0, 242.8, 58.0, 283.2]], "seconds": 1.18, "readable": true, "answer": "[{\"bbox_2d\": [0, 607, 145, 708], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-JEKPU4429YORYT", "boxes": [[180.8, 372.0, 252.8, 400.0]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [452, 930, 632, 1000], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-CNMZC8814WUGWY", "boxes": [[169.2, 223.2, 230.0, 250.8]], "seconds": 1.2, "readable": true, "answer": "[{\"bbox_2d\": [423, 558, 575, 627], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-WFNRZ5056GHYEE", "boxes": [], "seconds": 0.69, "readable": true, "answer": "[]"}
+{"photo": "solar-JAWLF30F2OTGER", "boxes": [[99.2, 214.0, 120.0, 254.0], [275.2, 270.0, 321.2, 292.0], [309.2, 252.0, 321.2, 278.0]], "seconds": 2.11, "readable": true, "answer": "[{\"bbox_2d\": [248, 535, 300, 635], \"label\": \"solar panel array\"}, {\"bbox_2d\": [688, 675, 803, 730], \"label\": \"solar panel array\"}, {\"bbox_2d\": [773, 630, 803, 695], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-HDNUT6D4CUTCGD", "boxes": [[184.0, 186.4, 225.2, 215.2]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [460, 466, 563, 538], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-PBRIH4B92ZIONZ", "boxes": [[188.0, 187.2, 221.6, 212.8]], "seconds": 1.21, "readable": true, "answer": "[{\"bbox_2d\": [470, 468, 554, 532], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-MZKBN7791ITYVV", "boxes": [], "seconds": 0.69, "readable": true, "answer": "[]"}
+{"photo": "solar-WYLZJ19E7PAQFY", "boxes": [[152.0, 99.2, 220.0, 124.8]], "seconds": 1.22, "readable": true, "answer": "[{\"bbox_2d\": [380, 248, 550, 312], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-EMRWL3ADDRZEKR", "boxes": [[176.0, 159.2, 209.2, 200.0], [309.2, 344.0, 342.0, 385.2]], "seconds": 1.66, "readable": true, "answer": "[{\"bbox_2d\": [440, 398, 523, 500], \"label\": \"solar panel array\"}, {\"bbox_2d\": [773, 860, 855, 963], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-JEZTT4473TEAUW", "boxes": [[142.8, 180.0, 177.6, 195.2]], "seconds": 1.19, "readable": true, "answer": "[{\"bbox_2d\": [357, 450, 444, 488], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-MJOKK3BE0PLCLE", "boxes": [[184.8, 180.0, 226.0, 220.0]], "seconds": 1.23, "readable": true, "answer": "[{\"bbox_2d\": [462, 450, 565, 550], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-VULPH746AMHCBC", "boxes": [[183.2, 171.6, 225.2, 221.2]], "seconds": 1.19, "readable": true, "answer": "[{\"bbox_2d\": [458, 429, 563, 553], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-PYCLW3953OJUFH", "boxes": [], "seconds": 0.7, "readable": true, "answer": "[]"}
+{"photo": "solar-SMMXS93B4HGMGZ", "boxes": [[132.0, 133.2, 163.2, 167.6]], "seconds": 1.25, "readable": true, "answer": "[{\"bbox_2d\": [330, 333, 408, 419], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-FCUGL4716GQKWN", "boxes": [[191.2, 178.8, 209.2, 196.0]], "seconds": 1.25, "readable": true, "answer": "[{\"bbox_2d\": [478, 447, 523, 490], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-VBJWFBF2NSHBW", "boxes": [[183.2, 185.2, 213.2, 215.2], [142.8, 187.2, 169.2, 211.2], [197.6, 348.0, 228.0, 372.0], [218.8, 313.2, 238.0, 342.8]], "seconds": 2.61, "readable": true, "answer": "[{\"bbox_2d\": [458, 463, 533, 538], \"label\": \"solar panel array\"}, {\"bbox_2d\": [357, 468, 423, 528], \"label\": \"solar panel array\"}, {\"bbox_2d\": [494, 870, 570, 930], \"label\": \"solar panel array\"}, {\"bbox_2d\": [547, 783, 595, 857], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-WKEMO7501HJNSH", "boxes": [[187.2, 188.0, 215.2, 222.4]], "seconds": 1.26, "readable": true, "answer": "[{\"bbox_2d\": [468, 470, 538, 556], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-BOJZU5A66XOLVB", "boxes": [], "seconds": 0.71, "readable": true, "answer": "[]"}
+{"photo": "solar-ZWINJ5CFEEYBYW", "boxes": [[183.2, 159.2, 200.0, 191.2], [191.2, 191.2, 210.8, 216.0], [222.0, 270.0, 242.0, 298.0], [62.0, 282.0, 82.8, 313.2]], "seconds": 2.6, "readable": true, "answer": "[{\"bbox_2d\": [458, 398, 500, 478], \"label\": \"solar panel array\"}, {\"bbox_2d\": [478, 478, 527, 540], \"label\": \"solar panel array\"}, {\"bbox_2d\": [555, 675, 605, 745], \"label\": \"solar panel array\"}, {\"bbox_2d\": [155, 705, 207, 783], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-GSLKZ2800AZVUI", "boxes": [[180.0, 183.2, 233.2, 222.0]], "seconds": 1.26, "readable": true, "answer": "[{\"bbox_2d\": [450, 458, 583, 555], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-GNTFZ685DNADVL", "boxes": [[176.8, 163.2, 206.8, 191.2]], "seconds": 1.22, "readable": true, "answer": "[{\"bbox_2d\": [442, 408, 517, 478], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-BQZYG8ECATDOCT", "boxes": [[348.0, 266.4, 400.0, 328.0]], "seconds": 1.25, "readable": true, "answer": "[{\"bbox_2d\": [870, 666, 1000, 820], \"label\": \"solar panel array\"}]"}
+{"photo": "solar-WAHLE5D2CSYSYB", "boxes": [], "seconds": 0.68, "readable": true, "answer": "[]"}

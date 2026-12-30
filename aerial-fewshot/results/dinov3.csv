@@ -1,0 +1,15 @@
+class,method,examples,AP@0.3,AP@0.5,threshold,found,false,missed,final
+pool,prototype,5,0.890,0.790,0.273,120,22,26,yes
+solar,prototype,5,0.210,0.157,,,,,
+tennis,prototype,5,0.310,,,,,,
+bunker,prototype,5,0.269,0.114,,,,,
+pool,linear,5,0.672,0.470,0.809,115,113,31,
+solar,linear,5,0.666,0.573,0.613,181,117,77,yes
+tennis,linear,5,0.246,0.176,0.534,40,42,62,yes
+bunker,linear,5,0.169,0.048,0.649,54,114,151,yes
+solar,linear,5 random,0.243 0.587 0.576,,,,,,
+solar,linear,10 random,0.532 0.541 0.586,,,,,,
+solar,linear,20 random,0.560 0.524 0.361,,,,,,
+bunker,linear,5 random,0.684 0.415 0.508,,,,,,
+bunker,linear,10 random,0.525 0.570 0.583,,,,,,
+bunker,linear,20 random,0.592 0.537 0.550,,,,,,

@@ -1,0 +1,9 @@
+# Your own answers and pictures. The published ones are in results/ and docs/img/.
+outputs/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,78 @@
+{"class": "tennis", "half": "a", "model": "qwen3-vl:4b-instruct", "examples": "glued", "digest": "84f7ed8042fa", "question": "The band at the top of this image shows 5 examples of tennis courts seen from above, each inside a red rectangle. Below the black line is an aerial photo, also taken from directly above. Find every tennis court in the photo below the line, not in the band. Draw one box per court, even when courts are side by side. Include courts partly hidden by trees or cut by the edge of the photo. Answer with a JSON list only, one entry per tennis court, like [{\"bbox_2d\": [x1, y1, x2, y2], \"label\": \"tennis court\"}]. Coordinates are integers from 0 to 1000, relative to the width and height of the whole image. If there is no tennis court in the photo, answer [].", "date": "2026-12-26"}
+{"photo": "tennis-montpellier-28_t_896_448", "boxes": [], "seconds": 1.14, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-14_t_512_0", "boxes": [[0.0, 417.064, 87.04, 512.0]], "seconds": 1.57, "readable": true, "answer": "[{\"bbox_2d\": [0, 847, 170, 1000], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-24_t_448_896", "boxes": [], "seconds": 0.91, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-00_t_896_896", "boxes": [], "seconds": 0.87, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-16_t_768_768", "boxes": [[367.616, 113.639, 411.136, 157.074]], "seconds": 1.49, "readable": true, "answer": "[{\"bbox_2d\": [718, 358, 803, 428], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-28_t_0_448", "boxes": [[440.32, 281.174, 512.0, 392.244], [499.2, 245.185, 512.0, 274.969]], "seconds": 1.99, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [860, 628, 1000, 807], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [975, 570, 1000, 618], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-08_t_768_0", "boxes": [], "seconds": 0.91, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-00_t_0_448", "boxes": [], "seconds": 0.89, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-04_t_448_896", "boxes": [[247.808, 38.559, 337.92, 158.315]], "seconds": 1.58, "readable": true, "answer": "```json\n[\n    {\n        \"bbox_2d\": [484, 237, 660, 430],\n        \"label\": \"tennis court\"\n    }\n]\n```"}
+{"photo": "tennis-montpellier-06_t_0_896", "boxes": [[0.0, 0.0, 265.216, 394.105]], "seconds": 1.43, "readable": true, "answer": "[{\"bbox_2d\": [0, 173, 518, 810], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-28_t_1024_768", "boxes": [], "seconds": 0.89, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-22_t_512_448", "boxes": [[0.0, 63.379, 61.44, 211.058]], "seconds": 1.43, "readable": true, "answer": "[{\"bbox_2d\": [0, 277, 120, 515], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-24_t_1344_448", "boxes": [[0.0, 121.085, 234.496, 305.994], [79.36, 82.614, 234.496, 220.365], [0.0, 220.365, 193.536, 369.285]], "seconds": 2.45, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [0, 370, 458, 668], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [155, 308, 458, 530], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [0, 530, 378, 770], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-12_t_448_896", "boxes": [[142.336, 1.329, 281.6, 176.93], [64.0, 1.329, 189.44, 150.869]], "seconds": 1.96, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [278, 177, 550, 460], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [125, 177, 370, 418], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-04_t_0_448", "boxes": [[450.56, 217.263, 512.0, 307.235], [495.104, 307.235, 512.0, 369.285]], "seconds": 2.02, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [880, 525, 1000, 670], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [967, 670, 1000, 770], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-16_t_0_448", "boxes": [[465.408, 101.229, 512.0, 231.534]], "seconds": 1.54, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [909, 338, 1000, 548], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-00_t_448_0", "boxes": [], "seconds": 0.88, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-00_t_896_0", "boxes": [], "seconds": 0.88, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-28_t_448_448", "boxes": [[0.0, 281.174, 106.496, 395.346], [50.176, 221.606, 165.376, 338.26], [176.128, 200.509, 288.256, 312.199], [237.056, 140.941, 349.696, 254.493], [322.56, 62.138, 435.2, 175.689], [382.464, 7.534, 495.104, 117.983], [409.6, 206.714, 512.0, 443.745]], "seconds": 4.39, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [0, 628, 208, 812], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [98, 532, 323, 720], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [344, 498, 563, 678], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [463, 402, 683, 585], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [630, 275, 850, 458], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [747, 187, 967, 365], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [800, 508, 1000, 890], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-22_t_448_448", "boxes": [[15.872, 63.379, 126.976, 207.955]], "seconds": 1.48, "readable": true, "answer": "[{\"bbox_2d\": [31, 277, 248, 510], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-00_t_448_1024", "boxes": [], "seconds": 0.92, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-14_t_448_448", "boxes": [], "seconds": 0.9, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-04_t_448_1024", "boxes": [[132.096, 367.424, 193.536, 446.848]], "seconds": 1.54, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [258, 767, 378, 895], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-18_t_448_0", "boxes": [[138.24, 406.515, 234.496, 512.0]], "seconds": 1.55, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [270, 830, 458, 1000], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-00_t_0_1024", "boxes": [], "seconds": 0.91, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-10_t_448_448", "boxes": [[0.0, 138.459, 165.376, 229.673]], "seconds": 1.51, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [0, 398, 323, 545], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-18_t_0_448", "boxes": [], "seconds": 0.88, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-02_t_0_448", "boxes": [], "seconds": 0.89, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-06_t_0_448", "boxes": [], "seconds": 0.88, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-14_t_448_0", "boxes": [[32.256, 414.582, 145.92, 510.759]], "seconds": 1.52, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [63, 843, 285, 998], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-20_t_448_448", "boxes": [], "seconds": 0.88, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-26_t_448_0", "boxes": [[62.976, 409.618, 190.976, 510.759]], "seconds": 1.55, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [123, 835, 373, 998], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-12_t_768_448", "boxes": [], "seconds": 0.87, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-10_t_0_448", "boxes": [[449.536, 143.423, 512.0, 229.673]], "seconds": 1.47, "readable": true, "answer": "[{\"bbox_2d\": [878, 406, 1000, 545], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-08_t_448_448", "boxes": [[75.776, 138.459, 219.136, 319.025], [65.024, 1.949, 168.96, 163.279]], "seconds": 1.96, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [148, 398, 428, 689], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [127, 178, 330, 438], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-12_t_768_1024", "boxes": [], "seconds": 0.92, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-00_t_448_896", "boxes": [], "seconds": 0.93, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-18_t_448_448", "boxes": [[147.968, 1.329, 244.736, 133.495]], "seconds": 1.44, "readable": true, "answer": "[{\"bbox_2d\": [289, 177, 478, 390], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-12_t_0_0", "boxes": [], "seconds": 0.88, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-12_t_448_1024", "boxes": [], "seconds": 0.89, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-14_t_512_448", "boxes": [], "seconds": 0.87, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-28_t_448_768", "boxes": [[0.0, 0.0, 108.544, 77.65]], "seconds": 1.43, "readable": true, "answer": "[{\"bbox_2d\": [0, 170, 212, 300], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-10_t_0_0", "boxes": [], "seconds": 0.89, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-26_t_448_448", "boxes": [[66.56, 0.0, 193.536, 54.692]], "seconds": 1.47, "readable": true, "answer": "[{\"bbox_2d\": [130, 170, 378, 263], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-24_t_1344_896", "boxes": [], "seconds": 0.91, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-24_t_1536_896", "boxes": [], "seconds": 0.91, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-24_t_896_0", "boxes": [], "seconds": 0.96, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-16_t_768_0", "boxes": [], "seconds": 0.92, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-18_t_448_512", "boxes": [[153.6, 1.329, 240.64, 68.343]], "seconds": 1.46, "readable": true, "answer": "[{\"bbox_2d\": [300, 177, 470, 285], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-24_t_448_0", "boxes": [], "seconds": 0.89, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-22_t_0_448", "boxes": [[476.16, 69.584, 512.0, 195.545]], "seconds": 1.5, "readable": true, "answer": "[{\"bbox_2d\": [930, 287, 1000, 490], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-06_t_0_1280", "boxes": [], "seconds": 0.91, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-24_t_896_448", "boxes": [[388.096, 113.639, 512.0, 300.41], [460.8, 230.914, 512.0, 337.019]], "seconds": 2.01, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [758, 358, 1000, 659], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [900, 547, 1000, 718], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-18_t_768_0", "boxes": [[99.84, 132.254, 143.36, 183.135], [80.896, 96.265, 124.416, 144.664], [62.464, 63.379, 105.984, 110.537], [9.728, 63.379, 53.248, 110.537]], "seconds": 2.83, "readable": true, "answer": "[{\"bbox_2d\": [195, 388, 280, 470], \"label\": \"tennis court\"}, {\"bbox_2d\": [158, 330, 243, 408], \"label\": \"tennis court\"}, {\"bbox_2d\": [122, 277, 207, 353], \"label\": \"tennis court\"}, {\"bbox_2d\": [19, 277, 104, 353], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-02_t_448_448", "boxes": [], "seconds": 0.91, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-16_t_448_768", "boxes": [], "seconds": 0.9, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-24_t_896_1344", "boxes": [], "seconds": 0.93, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-24_t_1536_448", "boxes": [[286.72, 69.584, 372.736, 152.11], [358.4, 106.814, 448.0, 191.202]], "seconds": 1.99, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [560, 287, 728, 420], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [700, 347, 875, 483], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-12_t_448_0", "boxes": [[256.0, 455.535, 358.4, 512.0]], "seconds": 1.49, "readable": true, "answer": "[{\"bbox_2d\": [500, 909, 700, 1000], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-00_t_1024_896", "boxes": [], "seconds": 0.88, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-06_t_896_448", "boxes": [[0.0, 189.34, 39.936, 249.529]], "seconds": 1.39, "readable": true, "answer": "[{\"bbox_2d\": [0, 480, 78, 577], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-10_t_512_0", "boxes": [], "seconds": 0.9, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-06_t_448_896", "boxes": [[128.0, 132.254, 285.696, 282.415], [215.04, 144.664, 285.696, 237.739]], "seconds": 1.97, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [250, 388, 558, 630], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [420, 408, 558, 558], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-06_t_448_1280", "boxes": [], "seconds": 0.9, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-08_t_448_0", "boxes": [[64.0, 442.504, 151.04, 512.0]], "seconds": 1.49, "readable": true, "answer": "[{\"bbox_2d\": [125, 888, 295, 1000], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-00_t_896_448", "boxes": [[0.0, 327.712, 215.04, 512.0]], "seconds": 1.53, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [0, 703, 420, 1000], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-24_t_448_1344", "boxes": [], "seconds": 0.89, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-28_t_448_0", "boxes": [[377.856, 449.33, 475.136, 512.0]], "seconds": 1.56, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [738, 899, 928, 1000], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-16_t_0_768", "boxes": [], "seconds": 0.9, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-20_t_0_448", "boxes": [], "seconds": 0.89, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-04_t_448_448", "boxes": [[0.0, 191.202, 122.88, 307.235], [46.08, 268.764, 158.72, 382.936], [239.104, 78.891, 358.4, 194.304], [264.704, 168.864, 384.0, 282.415], [245.76, 484.078, 312.32, 512.0]], "seconds": 3.44, "readable": true, "answer": "```json\n[\n    {\"bbox_2d\": [0, 483, 240, 670], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [90, 608, 310, 792], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [467, 302, 700, 488], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [517, 447, 750, 630], \"label\": \"tennis court\"},\n    {\"bbox_2d\": [480, 955, 610, 1000], \"label\": \"tennis court\"}\n]\n```"}
+{"photo": "tennis-montpellier-04_t_0_1024", "boxes": [], "seconds": 0.89, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-00_t_1024_448", "boxes": [[0.0, 338.26, 87.04, 512.0]], "seconds": 1.44, "readable": true, "answer": "[{\"bbox_2d\": [0, 720, 170, 1000], \"label\": \"tennis court\"}]"}
+{"photo": "tennis-montpellier-06_t_1024_1280", "boxes": [], "seconds": 0.92, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-24_t_0_1344", "boxes": [], "seconds": 0.89, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-02_t_0_0", "boxes": [], "seconds": 0.9, "readable": true, "answer": "[]"}
+{"photo": "tennis-montpellier-28_t_0_768", "boxes": [], "seconds": 0.9, "readable": true, "answer": "[]"}

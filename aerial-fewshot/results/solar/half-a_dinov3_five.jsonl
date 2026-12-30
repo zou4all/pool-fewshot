@@ -1,0 +1,96 @@
+{"class": "solar", "half": "a", "model": "dinov3", "examples": "five", "note": "the few-shot detector, with a threshold chosen on half a", "date": "2026-12-26"}
+{"photo": "solar-QFWEL2A5AEYQCP", "boxes": [[178.9, 180.4, 221.1, 201.5]]}
+{"photo": "solar-OFTEL3DFDXCKIY", "boxes": []}
+{"photo": "solar-MGRQZ3CD2TVTZN", "boxes": []}
+{"photo": "solar-SLRXH73E3JSZQR", "boxes": []}
+{"photo": "solar-GUGGP4830GBZKW", "boxes": []}
+{"photo": "solar-BIXVS3B77SUCKZ", "boxes": []}
+{"photo": "solar-LDUTM4E77PSASY", "boxes": [[169.8, 189.5, 212.0, 210.5], [16.7, 34.9, 37.8, 56.0]]}
+{"photo": "solar-GXOAK6A72EPKAB", "boxes": []}
+{"photo": "solar-YDUOGDD4PYBRN", "boxes": [[170.5, 179.6, 202.2, 211.3]]}
+{"photo": "solar-DJECK5784QAJAR", "boxes": [[279.6, 225.1, 311.3, 256.7]]}
+{"photo": "solar-VJFOY86B5DSKQY", "boxes": []}
+{"photo": "solar-XIMJS7BC5RFJVW", "boxes": [[178.2, 178.9, 230.9, 221.1], [207.6, 225.8, 228.7, 246.9]]}
+{"photo": "solar-BRMEM75C1WVRWS", "boxes": []}
+{"photo": "solar-XEVZVA19MKQDH", "boxes": []}
+{"photo": "solar-FKZZA16AAEZVZT", "boxes": []}
+{"photo": "solar-QJYXC80E6GYZJH", "boxes": []}
+{"photo": "solar-GPSKG4381ODCNG", "boxes": []}
+{"photo": "solar-AXGLF7D08UCXQL", "boxes": [[197.8, 244.0, 229.5, 265.1], [15.3, 270.5, 57.5, 302.2]]}
+{"photo": "solar-OJDKH48EFRBNRR", "boxes": [[187.3, 188.0, 240.0, 230.2]]}
+{"photo": "solar-JRWAP4D1CQIRQ", "boxes": [[197.8, 197.8, 229.5, 229.5]]}
+{"photo": "solar-ESSHK700DFKCBD", "boxes": [[169.8, 178.9, 212.0, 221.1]]}
+{"photo": "solar-NUMYT55DFYVSYV", "boxes": [[178.9, 161.5, 221.1, 193.1]]}
+{"photo": "solar-DMWKO1758HWBDV", "boxes": [[182.9, 176.7, 298.9, 250.5]]}
+{"photo": "solar-EZKRB8039IYHJQ", "boxes": [[143.3, 207.6, 174.9, 228.7]]}
+{"photo": "solar-EARXE7EA0BMIHL", "boxes": [[188.7, 198.5, 220.4, 219.6]]}
+{"photo": "solar-GQVHR49EETDRHX", "boxes": [[160.7, 180.4, 202.9, 201.5], [288.0, 334.2, 330.2, 365.8]]}
+{"photo": "solar-CRIXG43C5JCFMJ", "boxes": [[170.5, 197.1, 202.2, 239.3], [51.6, 260.7, 93.8, 302.9]]}
+{"photo": "solar-FBNGX83F7IXBCX", "boxes": []}
+{"photo": "solar-NXWQA9790CFEWB", "boxes": []}
+{"photo": "solar-ZYQYH2C72JCDSS", "boxes": [[180.4, 179.6, 201.5, 211.3], [133.5, 162.2, 175.6, 183.3]]}
+{"photo": "solar-GQEFW1F88LRZXD", "boxes": [[204.7, 215.3, 268.0, 257.5], [286.5, 231.3, 349.8, 305.1]]}
+{"photo": "solar-WBJCR1411NYUKP", "boxes": []}
+{"photo": "solar-QCVOY6426PUZDO", "boxes": []}
+{"photo": "solar-KTUJU7033HZCGD", "boxes": [[140.4, 187.3, 214.2, 240.0], [34.9, 153.1, 56.0, 174.2], [70.5, 326.5, 102.2, 337.1], [370.5, 315.3, 400.0, 357.5]]}
+{"photo": "solar-EJMLX685FAFLCD", "boxes": [[179.6, 188.7, 211.3, 220.4]]}
+{"photo": "solar-QKGTC137YAAYQ", "boxes": [[169.8, 170.5, 212.0, 202.2]]}
+{"photo": "solar-HTXRI6D2DIRBGS", "boxes": [[244.0, 225.8, 265.1, 246.9], [178.2, 179.6, 230.9, 211.3]]}
+{"photo": "solar-CSKTQ714EPNZFD", "boxes": []}
+{"photo": "solar-BLXSS7D7CXVFBG", "boxes": []}
+{"photo": "solar-BWLHH1844IHTIA", "boxes": [[197.8, 160.7, 229.5, 202.9]]}
+{"photo": "solar-RMFKM51B6OMCPE", "boxes": [[178.9, 155.6, 221.1, 271.6]]}
+{"photo": "solar-MZUOM458DIBMTW", "boxes": []}
+{"photo": "solar-CAGRH411FTMNLG", "boxes": [[160.7, 179.6, 202.9, 211.3]]}
+{"photo": "solar-HYCQS6029BGVCA", "boxes": [[169.1, 99.6, 221.8, 236.7]]}
+{"photo": "solar-NLRVQ19D0MWVET", "boxes": [[188.0, 189.5, 230.2, 210.5]]}
+{"photo": "solar-TTDDT4FF4FCKTW", "boxes": [[325.8, 216.0, 346.9, 247.6], [178.9, 179.6, 221.1, 211.3]]}
+{"photo": "solar-VQGUF693EBXHKE", "boxes": [[180.4, 170.5, 201.5, 202.2]]}
+{"photo": "solar-FQMHF79FDQOIOQ", "boxes": [[169.8, 197.8, 212.0, 229.5], [261.5, 89.5, 293.1, 110.5]]}
+{"photo": "solar-CHRUX47C6WNAEE", "boxes": [[188.7, 151.6, 220.4, 193.8], [334.2, 334.2, 365.8, 365.8]]}
+{"photo": "solar-QGBUY1235ZZCHL", "boxes": [[216.7, 206.9, 237.8, 238.5]]}
+{"photo": "solar-ZUHFO9AB5OQMWB", "boxes": []}
+{"photo": "solar-IVPXN2A47CENCX", "boxes": []}
+{"photo": "solar-HLOQC704DTSXAI", "boxes": [[159.3, 179.6, 222.5, 211.3], [0.0, 162.2, 29.5, 183.3]]}
+{"photo": "solar-YKKZX8980TKXQC", "boxes": []}
+{"photo": "solar-WRVAS4C42OFVZY", "boxes": [[170.5, 169.8, 202.2, 212.0], [161.5, 115.3, 193.1, 157.5]]}
+{"photo": "solar-CHVQJ441ANFSDY", "boxes": [[297.8, 234.2, 329.5, 265.8], [161.5, 188.7, 193.1, 220.4]]}
+{"photo": "solar-PNKJR38EDFHZUU", "boxes": [[187.3, 160.0, 240.0, 212.7]]}
+{"photo": "solar-AGWCW172BUKCLQ", "boxes": []}
+{"photo": "solar-CPHFA5536FYDWZ", "boxes": [[198.5, 170.5, 219.6, 202.2]]}
+{"photo": "solar-HPFNS1C8APVHRL", "boxes": []}
+{"photo": "solar-KLBCN7223RWKXC", "boxes": []}
+{"photo": "solar-BVRNX2C7FKXFNN", "boxes": []}
+{"photo": "solar-AMNPQ4377GAANL", "boxes": []}
+{"photo": "solar-AABCN78E1YHCWW", "boxes": [[189.5, 179.6, 210.5, 211.3]]}
+{"photo": "solar-AKHYZ3B37CHDQT", "boxes": [[197.1, 188.7, 239.3, 220.4]]}
+{"photo": "solar-KFDRB611ZQBDB", "boxes": [[170.5, 189.5, 202.2, 210.5], [167.6, 278.9, 241.5, 321.1]]}
+{"photo": "solar-MFNTY6D70RLEKJ", "boxes": []}
+{"photo": "solar-WFKUO3EA2GZXJB", "boxes": [[150.2, 178.9, 213.5, 221.1]]}
+{"photo": "solar-BJSDI4181ELCRD", "boxes": []}
+{"photo": "solar-EIIVJ3F9QHGVQ", "boxes": [[207.6, 243.3, 228.7, 274.9]]}
+{"photo": "solar-NIBSJ4E1EIGUUL", "boxes": []}
+{"photo": "solar-XPFLS3C69ORQRH", "boxes": []}
+{"photo": "solar-JEKPU4429YORYT", "boxes": [[176.0, 360.7, 260.4, 400.0], [253.1, 380.4, 274.2, 400.0]]}
+{"photo": "solar-CNMZC8814WUGWY", "boxes": [[188.0, 225.1, 230.2, 256.7]]}
+{"photo": "solar-WFNRZ5056GHYEE", "boxes": []}
+{"photo": "solar-JAWLF30F2OTGER", "boxes": [[98.5, 215.3, 119.6, 257.5], [270.5, 271.3, 302.2, 292.4], [288.7, 323.6, 320.4, 376.4]]}
+{"photo": "solar-HDNUT6D4CUTCGD", "boxes": [[178.9, 188.7, 221.1, 220.4], [88.0, 97.1, 130.2, 139.3]]}
+{"photo": "solar-PBRIH4B92ZIONZ", "boxes": []}
+{"photo": "solar-MZKBN7791ITYVV", "boxes": []}
+{"photo": "solar-WYLZJ19E7PAQFY", "boxes": []}
+{"photo": "solar-EMRWL3ADDRZEKR", "boxes": [[179.6, 150.9, 211.3, 203.6], [306.9, 342.5, 338.5, 384.7]]}
+{"photo": "solar-JEZTT4473TEAUW", "boxes": []}
+{"photo": "solar-MJOKK3BE0PLCLE", "boxes": [[188.7, 178.9, 220.4, 221.1]]}
+{"photo": "solar-VULPH746AMHCBC", "boxes": [[178.9, 169.1, 221.1, 221.8]]}
+{"photo": "solar-PYCLW3953OJUFH", "boxes": []}
+{"photo": "solar-SMMXS93B4HGMGZ", "boxes": [[132.7, 133.5, 185.5, 175.6]]}
+{"photo": "solar-FCUGL4716GQKWN", "boxes": []}
+{"photo": "solar-VBJWFBF2NSHBW", "boxes": [[178.9, 178.9, 221.1, 221.1], [143.3, 179.6, 174.9, 211.3]]}
+{"photo": "solar-WKEMO7501HJNSH", "boxes": [[178.9, 188.0, 221.1, 230.2]]}
+{"photo": "solar-BOJZU5A66XOLVB", "boxes": []}
+{"photo": "solar-ZWINJ5CFEEYBYW", "boxes": [[225.8, 270.5, 246.9, 302.2], [189.5, 160.0, 210.5, 212.7], [62.2, 279.6, 83.3, 311.3], [279.6, 214.5, 311.3, 267.3]]}
+{"photo": "solar-GSLKZ2800AZVUI", "boxes": [[177.5, 178.9, 240.7, 221.1], [268.4, 23.6, 331.6, 76.4]]}
+{"photo": "solar-GNTFZ685DNADVL", "boxes": [[179.6, 161.5, 211.3, 193.1]]}
+{"photo": "solar-BQZYG8ECATDOCT", "boxes": []}
+{"photo": "solar-WAHLE5D2CSYSYB", "boxes": []}

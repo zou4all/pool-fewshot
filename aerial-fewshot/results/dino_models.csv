@@ -1,0 +1,12 @@
+model,parameters,trained on,AP@0.3,AP@0.5,seconds,note
+dinov3-vitl16-pretrain-sat493m,300M,satellite,0.783,0.659,0.24,the one used here
+dinov2-with-registers-base,86M,web,0.766,0.556,0.13,
+dinov3-vit7b16-pretrain-sat493m,7B,satellite,0.637,,2.4,4-bit weights
+dinov2-base,86M,web,0.621,0.392,0.13,
+dinov3-vit7b16-pretrain-sat493m,7B,satellite,0.618,,3.1,8-bit weights
+dinov3-vitl16-pretrain-lvd1689m,300M,web,0.615,0.286,0.86,
+dinov3-vitb16-pretrain-lvd1689m,86M,web,0.586,0.325,0.09,
+dinov2-with-registers-large,300M,web,0.545,,0.29,
+dinov3-vit7b16-pretrain-lvd1689m,7B,web,0.511,,2.4,4-bit weights
+dinov3-vits16-pretrain-lvd1689m,22M,web,0.181,,0.05,
+dinov2-large,300M,web,0.000,,0.29,"not a measurement but a bug, never found"
